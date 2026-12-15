@@ -32,7 +32,8 @@ MIN_REAL_SOL = 4.0           # reserve depth needed for a real position
 MAX_REAL_SOL = 62.0          # past this the curve is late-stage, upside thins
 MIN_BUYERS = 22               # distinct buying wallets
 MIN_FLOW_RATIO = 3.2         # buy SOL / sell SOL over the coin's life
-MIN_RECENT_NET_SOL = 0.8     # net inflow over the recent window
+MIN_RECENT_NET_SOL = 1.0     # net inflow over the recent window; fees are
+# ~2.5% round trip, so demand a real inflow cushion before paying them
 RECENT_WINDOW_SLOTS = 250
 MAX_PRICE_MULT = 7.0         # vs the create price; avoid chasing verticals
 MIN_MOMENTUM = 0.04          # price gain over the recent window
